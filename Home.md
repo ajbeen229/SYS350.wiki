@@ -2,3 +2,4 @@
 ***
 ### Milestone 1
 > [[ESXi Setup]]
+> [[Datastore Setup]]
