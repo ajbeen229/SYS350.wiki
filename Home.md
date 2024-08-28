@@ -2,4 +2,4 @@
 ***
 ### Milestone 1
 > [[ESXi Setup]]  
-> [[Datastore Setup]]
+> [[Datastore/Virtual Switch Setup]]
