@@ -2,5 +2,5 @@
 ***
 ### Milestone 1
 > [[ESXi Setup]]  
-> [[Datastore-Virtual Switch Setup]]
+> [[Datastore-Virtual Switch Setup]]  
 > [[Firewall and Management VMs]]
