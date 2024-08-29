@@ -1,5 +1,17 @@
 ## Setting up pfSense Firewall
-1. 
+1. Start by creating a VM from the Virtual Machines tab and give it the proper settings  
+    > This includes telling the VM which OS is going to be running.
+    ![image](https://github.com/user-attachments/assets/6453b029-734f-4f3c-a430-b394bee2e725)
+
+    > As well as specifying how much of each resource to allocate and which OS to install with the ISO file. Make sure to use **thin provisioning**
+    ![image](https://github.com/user-attachments/assets/1c2f6601-ddde-409b-a278-429dee713121)
+
+2. Check out _**Setting up Management VM**_ before continuing to finish firewall setup via GUI
+3. Go through the pfSense GUI wizard changing hostname, domain, DNS, admin password, and RFC1918 checkbox to ensure WAN connectivity
+4. When everything is all set up, the Management console should have access to the outside world via the pfSense firewall as shown here:
+
+    ![image](https://github.com/user-attachments/assets/8a7d5976-2c78-4da6-a6ab-d544cbc576ef)
+
 
 ## Setting up Management VM
 1. Just like before, create a new VM with the desired settings
