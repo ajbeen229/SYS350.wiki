@@ -1,5 +1,7 @@
 # Welcome to the SYS350 wiki!
-***
+
+> ## [[Definitions|Definitions and Things to Remember]]
+
 ### Milestone 1
 > [[ESXi Setup]]  
 > [[Datastore‐Virtual Switch Setup]]  
