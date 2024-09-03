@@ -6,11 +6,11 @@
 2. Once the datastore is setup, we can create a folder for other ISOs we might want within the datastore:
 
     ![image](https://github.com/user-attachments/assets/df98aa3d-e0c4-47b8-ae7d-6b5cd705fd6a)
-    > **From this menu we can also uploads files to the directories, such as ISOs**
+    > **From this menu we can also upload files to the directories, such as ISOs**
 
 ## Creating a Virtual Switch
 1. Under the "Networking" tab on the left-hand side, select the "Virtual switches" tab and enter the `Add standard virtual switch` interface
-2. Name the switch and make sure to remove the unlink unless there is another physical NIC to connect to:
+2. Name the switch and make sure to remove the uplink unless there is another physical NIC to connect to:
 
     ![chrome_2DqVXxownf](https://github.com/user-attachments/assets/b508e238-36be-4ca3-ba20-d8f6368bb34d)
     ![image](https://github.com/user-attachments/assets/0ddebd4c-a842-4b56-bbbd-1b06d410fb38)
