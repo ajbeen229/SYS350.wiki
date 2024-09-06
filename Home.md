@@ -5,4 +5,5 @@
 ### Milestone 1
 > [[ESXi Setup]]  
 > [[Datastore‐Virtual Switch Setup]]  
-> [[Firewall and Management VMs]]
+> [[Firewall and Management VMs]]  
+> [[Milestone 1 Tips and Reflection]]
