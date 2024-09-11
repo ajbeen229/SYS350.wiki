@@ -9,6 +9,26 @@
 
 ## Configuration
 1. Set IPv4 adapter settings to align with the network however you wish
+2. Add ADDS and DNS
+3. Add a new forest with a good domain name
+
+    ![image](https://github.com/user-attachments/assets/44df7bb0-928d-420f-902c-6a8937b47af4)
+
+4. Create a new user part of the Domains Admins and Enterprise Admins groups
+5. Create DNS records for VMs
+    > **Including a reverse PTR for DC!**  
+    > Quick refresher for adding a reverse lookup zone 
+
+    ![image](https://github.com/user-attachments/assets/cf28f747-0b52-46fe-9e31-7e13d0f28594)
+6. After all is said and done, we should be able to SSH into the DC box and retrieve the DNs records that we set up:
+
+    ![image](https://github.com/user-attachments/assets/afba6d9d-4d28-4952-9849-3b05adc06e60)
+
+
+
+
+
+
     
 
 
