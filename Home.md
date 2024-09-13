@@ -11,4 +11,4 @@
 ### Milestone 2
 > [[ADDS and DNS]]  
 > [[vCenter Installation]]  
-> [[SSO Intergration]]  
+> [[SSO Integration]]  
