@@ -29,8 +29,8 @@
 
     > **Assign the licenses**
 
-    <img src=https://github.com/user-attachments/assets/0084f967-7c12-435f-a73a-727baba104fb height=220>
-    <img src=https://github.com/user-attachments/assets/8e72c64d-e6f1-4cb9-b61c-d6436ff43eab height=220>
+    <img src=https://github.com/user-attachments/assets/0084f967-7c12-435f-a73a-727baba104fb height=300>
+    <img src=https://github.com/user-attachments/assets/8e72c64d-e6f1-4cb9-b61c-d6436ff43eab height=300>
 
 
 
