@@ -14,4 +14,5 @@
 > [[SSO Integration]]
 
 ### Milestone 3
-> [[Nested Virtualization Setup]]
+> [[Nested Virtualization]]  
+> [[Making Templates]]
