@@ -11,4 +11,7 @@
 ### Milestone 2
 > [[ADDS and DNS]]  
 > [[vCenter Installation]]  
-> [[SSO Integration]]  
+> [[SSO Integration]]
+
+### Milestone 3
+> [[Nested Virtualization Setup]]
