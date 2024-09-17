@@ -12,7 +12,9 @@
 > [[ADDS and DNS]]  
 > [[vCenter Installation]]  
 > [[SSO Integration]]
+> [[Milestone 2 Tips and Reflection]]
 
 ### Milestone 3
 > [[Nested Virtualization]]  
 > [[Making Templates]]
+> [[Milestone 3 Tips and Reflection]]
