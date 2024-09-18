@@ -15,8 +15,12 @@
 > _see [[Milestone 3 Tips and Reflection]] for help with VMWare tools_
 
 # Convert to Template
-1. For this section we configured DHCP so new boxes have the option
-   * 
+**1. For this section we configured DHCP so new boxes have the option**  
+   * We need to set the range to 10.0.17.0/24  
+   * With and exclusion range of 10.0.17.2-4 for our static boxes
+
+![{B48B49F5-DDD4-4C2D-954C-DFAB77D897B5}](https://github.com/user-attachments/assets/ab3a23a0-0bca-4636-a7d3-62979467cb80)
+
 
 ![{CAF8F6B7-01FC-4379-BBE4-FE959AA51BEF}](https://github.com/user-attachments/assets/f315d71e-2860-41dd-9cec-f0a1aaf53599)
 
