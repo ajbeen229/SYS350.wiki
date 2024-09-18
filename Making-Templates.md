@@ -15,6 +15,8 @@
 > _see [[Milestone 3 Tips and Reflection]] for help with VMWare tools_
 
 # Convert to Template
+1. For this section we configured DHCP so new boxes have the option
+   * 
 
 ![{CAF8F6B7-01FC-4379-BBE4-FE959AA51BEF}](https://github.com/user-attachments/assets/f315d71e-2860-41dd-9cec-f0a1aaf53599)
 
