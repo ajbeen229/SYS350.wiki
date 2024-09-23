@@ -18,3 +18,7 @@
 > [[Nested Virtualization]]  
 > [[Making Templates]]  
 > [[Milestone 3 Tips and Reflection]]
+
+### Milestone 4
+> [[Automation Setup]]
+> link to video
