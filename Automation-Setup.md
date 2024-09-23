@@ -35,6 +35,10 @@ pip3 install pyvmomi
 pip3 install pyvim
 ```
 
+We can then use pyVim to connect manually (for now) to our vCenter server and get some information:
+
+![image](https://github.com/user-attachments/assets/e2e0e638-8923-419b-a358-22fe4b484ec2)
+
 
 
 
