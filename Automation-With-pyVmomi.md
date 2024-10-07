@@ -39,10 +39,12 @@ A second thing we can do with pyVmomi is getting our session information. This p
 The third thing we can do for now is listing out VM information. There are a few different ways to do this but to get to the VMs in pyVmomi we have to access:
 ```
 for every child object in (each datacenter but in our case it's just one):
-content.rootFolder.childEntity
+    
+    content.rootFolder.childEntity
 
 we'll do stuff to each VM in:
-vmFolder.childEntity
+    
+    vmFolder.childEntity
 ```
 
 Then we can access a bunch of objects and methods through each VM themselves as seen in the reference.
