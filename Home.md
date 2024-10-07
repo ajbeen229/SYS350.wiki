@@ -21,4 +21,4 @@
 
 ### Milestone 4
 > [[Automation Setup]]  
-> link to video
+> [[Automation With pyVmomi]]
