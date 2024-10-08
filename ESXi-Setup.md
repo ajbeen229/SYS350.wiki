@@ -23,7 +23,7 @@
 
     ![image](https://github.com/user-attachments/assets/870fecfc-0483-4c51-9df5-9df2b97c30a2)
 
-6. Log in to vSphere!
+6. Log in to ESXi!
 
     ![image](https://github.com/user-attachments/assets/4786b586-2c88-4a31-9b9e-dfce4444bbf8)
 
