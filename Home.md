@@ -22,3 +22,9 @@
 ### Milestone 4
 > [[Automation Setup]]  
 > [[Automation With pyVmomi]]
+
+### Milestone 5
+> [[More Automation with pyVmomi]]
+
+### Milestone 6
+> [[Storage and Roles]]
