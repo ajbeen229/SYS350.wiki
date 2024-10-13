@@ -27,4 +27,5 @@
 > [[More Automation with pyVmomi]]
 
 ### Milestone 6
-> [[Storage and Roles]]
+> [[NFS Storage]]
+> [[Role Based Access Control]]
