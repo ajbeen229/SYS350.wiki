@@ -1,1 +1,1 @@
-save
+I found this part of working with vCenter pretty straightforward and not too complex. I feel like I understand how to delegate permissions well alongside setting up users and groups at this point. I did not get stuck at any point during this lab which made for a pleasant experience but I can't wait to get stuck on another lab in the future!
