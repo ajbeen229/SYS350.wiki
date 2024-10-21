@@ -30,3 +30,6 @@
 > [[NFS Storage]]  
 > [[Role Based Access Control]]  
 > [[Milestone 6 Tips and Reflection]]
+
+### Milestone 7
+> [[Milestone 7 Troubleshooting]]
