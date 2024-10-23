@@ -36,4 +36,7 @@
 ### Milestone 7
 > [[Milestone 7 Troubleshooting]]
 
-## Open Stack
+## OpenStack
+
+### Milestone 8
+> [[Installing OpenStack]]
