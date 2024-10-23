@@ -2,6 +2,8 @@
 
 > ## [[Definitions|Definitions and Things to Remember]]
 
+## VMWare vSphere/vCenter
+
 ### Milestone 1
 > [[ESXi Setup]]  
 > [[Datastore‐Virtual Switch Setup]]  
@@ -33,3 +35,5 @@
 
 ### Milestone 7
 > [[Milestone 7 Troubleshooting]]
+
+## Open Stack
