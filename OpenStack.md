@@ -1,0 +1,5 @@
+### Milestone 8
+> [[Installing OpenStack]]
+
+### Milestone 9
+> [[Components of OpenStack]]
