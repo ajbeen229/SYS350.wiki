@@ -6,7 +6,4 @@
 
 ---
 
-## OpenStack
-
-### Milestone 8
-> [[Installing OpenStack]]
+## [[OpenStack]]
