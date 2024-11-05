@@ -15,8 +15,12 @@ The result should allow us to log in with the newly created user:
 
 To add an image, we can run the following command:
 
-    microstack.openstack image create --disk-format qcow2 --min-disk 8 --min-ram 512 --file <path-to-image> --private ubuntu-focal
-> This command will create a new image. `qcow2` is the format for a QEMU emulator. `--private` means only the owner can access it
+    microstack.openstack image create --disk-format qcow2 --min-disk 8 --min-ram 512 --file <imageFile> --private <imageName>
+    
+    disk-format    qcow2 is a Qemu emulation format
+    min-disk       in gigabytes
+    min-ram        in megabytes
+    private        make the image only accessible to the user that created it
 
 Additionally, we can create **[flavors](https://docs.openstack.org/python-openstackclient/pike/cli/command-objects/flavor.html)** to apply to instances to customize their virtual resources:
 
