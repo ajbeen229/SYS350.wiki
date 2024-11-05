@@ -26,13 +26,18 @@ Additionally, we can create **[flavors](https://docs.openstack.org/python-openst
 Both of these actions can also be done in the dashboard by navigating to `Admin > Compute > Images/Flavors > Create <object>`
 
 ## Identities
-### Domains
+### Domains, Users, Groups, and Roles
 
 We can create our own domains within MicroStack:
 
     microstack.openstack domain create --description "Put something here" <domainName>
     microstack.openstack
 > _Sometimes the description can cause an error for some reason, it is ok to omit_
+
+We can also create users and add them to a domain or group:
+
+    microstack.openstack user create --domain <domainName> --password <password> <username>
+    
 
 
 
