@@ -73,7 +73,7 @@ To create a floating IP:
 
 To create and manage security groups:
 
-    microstack.openstack security group create <groupName>
+    microstack.openstack security group create <securityGroupName>
     microstack.openstack security group rule create --remote-ip 0.0.0.0/0 --dst-port 22:22 --protocol tcp --ingress <groupName>
 
     --remote-ip    specified as zeroes here to indicate any IP
@@ -89,7 +89,18 @@ Instances are the virtual machines of OpenStack.
 
 To create an instance from the client:
 
-    microstack.openstack server create --flavor <flavorName> --image <imageName> --network <networkName> --key-name <keyPairName> 
+    microstack.openstack server create --flavor <flavorName> --image <imageName> --network <networkName> --key-name <keyPairName> --min 2 --max 2 <instanceName>
+
+    --min    minimum number of instances to create
+    --max    maximum number of instances to create
+
+> _The min and max values specify the number of instances to create and subsequently append a number to the end of the instance name._
+
+When attempting to connect to an instance that we've created, SSH will not work unless we attach a security group with the permissions to do so such as the one mentioned above in _Networks_:
+
+    microstack.openstack server add security group <instanceName> <securityGroupName>
+
+
 
 
 
