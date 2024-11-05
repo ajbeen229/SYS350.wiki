@@ -2,5 +2,5 @@
 > [[Installing OpenStack]]
 
 ### Milestone 9
-> [[Components of OpenStack]]
+> [[Components of OpenStack]]  
 > [[Change]]
