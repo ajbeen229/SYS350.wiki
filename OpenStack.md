@@ -6,3 +6,4 @@
 > [[Basics of OpenStack]]
 
 ### Milestone 10
+> [[Windows KVM Configuration]]
