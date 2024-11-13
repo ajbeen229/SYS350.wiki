@@ -26,9 +26,9 @@ After it is done installing, we will have access to the manager:
   a. The first CDROM is for the base image and the disk bus should be set to **`VirtIO`**  
   b. We can add a second CDROM for the [VirtIO drivers](https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.262-2/) with the disk bus set to VirtIO again
 
-<img src=https://github.com/user-attachments/assets/38eec0a2-1e98-4ce6-b86f-de93dd89a313 height=300>
+    <img src=https://github.com/user-attachments/assets/38eec0a2-1e98-4ce6-b86f-de93dd89a313 height=300>
 
-<img src=https://github.com/user-attachments/assets/fed16022-60dc-42fb-b6d0-6357c6f79e27 height=300>
+    <img src=https://github.com/user-attachments/assets/fed16022-60dc-42fb-b6d0-6357c6f79e27 height=300>
 
 4. Start installing windows, when it asks for a disk select 'load drivers' and choose **`2k19`**  
 5. Set admin password, `sconfig` settings, install VirtIO drivers and Qemu agent from CDROM device, and run Cloudbase-Init from [here](https://cloudbase.it/cloudbase-init/)  
