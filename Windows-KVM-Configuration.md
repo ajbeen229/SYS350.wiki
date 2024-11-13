@@ -85,6 +85,19 @@ After these steps are completed, we should see our instance in OpenStack with ou
 
 ## Testing
 
+If everything was set up correctly, we should be able to ping the Windows Server machine through it's floating IP:
+
+<img src=https://github.com/user-attachments/assets/ad146b86-e43b-4c7e-b497-7359838b6acf height=500>
+
+> If this does not work, add a new firewall rule on the server itself to allow ICMP requests.
+
+We should also be able to RDP into the instance with any RDP tool, but in this case we used Remmina:
+
+    sudo apt install remmina
+
+![image](https://github.com/user-attachments/assets/25b43ac6-9561-4bf0-95c7-c455fd72b33e)
+
+**And we're done!**
 
 
 
