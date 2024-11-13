@@ -79,6 +79,8 @@ Launch a new instance from the image we just created, then add the security grou
     microstack.openstack --insecure server add security group <serverName> <groupName>
     microstack.openstack --insecure serer add floating ip <serverName> <IP>
 
+> If adding the security group does not work, grab its ID and replace `<groupName>` with `<groupID>`
+
 After these steps are completed, we should see our instance in OpenStack with our configuration!
 
 <img src=https://github.com/user-attachments/assets/26329c27-ee13-4f42-b53d-fdb75a4f6c99 width=900>
