@@ -27,6 +27,15 @@ Now, all we have to do is create a new virtual machine that uses our new linked 
 
 <img src=https://github.com/user-attachments/assets/420940cf-c9f8-47f9-ad08-8578093481de width=800>
 
+## Automation
+
+
+
+
+![image](https://github.com/user-attachments/assets/b4f0cfce-dde7-4a31-aa17-902e7dc12901)
+![image](https://github.com/user-attachments/assets/d42f7a58-dd4c-4b5f-b043-75e84f77ea3f)
+![image](https://github.com/user-attachments/assets/9805e521-56dd-467a-ade2-cdc67e6c5158)
+![image](https://github.com/user-attachments/assets/99a92879-a337-4238-b2b1-ebe19e1f520d)
 
 
 
