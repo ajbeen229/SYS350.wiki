@@ -36,6 +36,12 @@ Getting into the weeds a little bit, we can also create a linked clone using Pow
 > This creates our new virtual machine. Ensure the VHDPath variable is set to the VHD that we just created as a differential disk.  
 > The second command makes sure secure boot is off (for Linux-based operating systems).
 
+Now we have a linked clone!
+
+![image](https://github.com/user-attachments/assets/9cb61e28-492c-430a-b16c-92ee977c6fb5)
+
+
+
 
 
 
